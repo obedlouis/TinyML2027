@@ -1,6 +1,10 @@
-# Projet TinyML - Instrumentation 3
+# Projet TinyML — Instrumentation 3
 
-- Partie 1 : classification des vibrations.
-- Partie 2 : classification audio et reconnaissance de mots-clés avec Edge Impulse.
+Année universitaire 2026–2027.
 
-Structure initiale du projet ; les codes, données et résultats seront complétés au fur et à mesure.
+| Partie | Contenu | État |
+|---|---|---|
+| [1 — Vibrations](PARTIE_1_ClassificationVibrations/README.md) | Acquisition IMU, analyse FFT, entraînement, déploiement INT8 | Implémentée et testée sur Arduino |
+| [2 — Audio](PARTIE_2_ClassificationAudio/README.md) | Reconnaissance de mots, Edge Impulse, Arduino, Node-RED | À compléter |
+
+La première partie contient les données expérimentales, les programmes, le notebook exécuté, les modèles, les tests et les éléments de démonstration.
